@@ -14,7 +14,7 @@
   <meta property="og:site_name" content="Миляуша — Дизайнер">
   <meta property="og:title" content="Миляуша — Дизайнер">
   <meta property="og:description" content="Портфолио дизайнера Миляуши: графический и UX-дизайн, визуальные композиции, контакты и форма обратной связи.">
-  <meta property="og:image" content="photo.webp">
+  <meta property="og:image" content="https://milkishahahaha.github.io/portfolio/images/content/photo.webp">
   <meta property="og:image:alt" content="Портрет дизайнера Миляуши">
 
   <!-- Структурированные данные Schema.org (JSON-LD) -->
@@ -25,7 +25,7 @@
     "name": "Миляуша",
     "jobTitle": "Дизайнер",
     "description": "Портфолио дизайнера Миляуши: графический и UX-дизайн, визуальные композиции, контакты и форма обратной связи.",
-    "image": "photo.webp",
+    "image": "https://milkishahahaha.github.io/portfolio/images/content/photo.webp",
     "sameAs": [
       "https://t.me/ktotuchelovek",
       "https://vk.com/mihuro"
@@ -33,13 +33,12 @@
   }
   </script>
 
-  <!-- Фавиконки (положите сгенерированные файлы в корень проекта рядом с index.html) -->
-  <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <!-- Фавиконки -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-icon.png">
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <!-- Декоративные элементы фона -->
@@ -71,7 +70,7 @@
       <div class="photo-wrapper">
         <span class="tape tape--top-right" aria-hidden="true"></span>
         <span class="tape tape--bottom-left" aria-hidden="true"></span>
-        <img src="photo.webp" alt="Портрет дизайнера Миляуши" class="profile-photo">
+        <img src="images/content/photo.webp" alt="Портрет дизайнера Миляуши" class="profile-photo">
       </div>
 
       <article class="notepad-card">
@@ -112,12 +111,12 @@
                 <button
                   type="button"
                   class="work-trigger"
-                  data-modal-src="work1.webp"
+                  data-modal-src="images/content/work1.webp"
                   data-modal-title="Геометрическая композиция — Работа 1"
                   data-modal-desc="Графическая работа с контрастными формами и световыми лучами."
                   aria-label="Открыть работу 1"
                 >
-                  <img src="work1.webp" alt="Геометрическая композиция — Работа 1" class="work-img work-img--zoom-dark">
+                  <img src="images/content/work1.webp" alt="Геометрическая композиция — Работа 1" class="work-img work-img--zoom-dark">
                 </button>
               </figure>
               <div class="film-holes film-holes--bottom" aria-hidden="true"></div>
@@ -130,12 +129,12 @@
                 <button
                   type="button"
                   class="work-trigger"
-                  data-modal-src="work2.webp"
+                  data-modal-src="images/content/work2.webp"
                   data-modal-title="Серия стилизаций — Работа 2"
                   data-modal-desc="Серия графических поисков и модульных стилизаций объекта."
                   aria-label="Открыть работу 2"
                 >
-                  <img src="work2.webp" alt="Серия стилизаций — Работа 2" class="work-img work-img--zoom-grid">
+                  <img src="images/content/work2.webp" alt="Серия стилизаций — Работа 2" class="work-img work-img--zoom-grid">
                 </button>
               </figure>
               <div class="film-holes film-holes--bottom" aria-hidden="true"></div>
@@ -148,12 +147,12 @@
                 <button
                   type="button"
                   class="work-trigger"
-                  data-modal-src="work3.webp"
+                  data-modal-src="images/content/work3.webp"
                   data-modal-title="Дизайн-проект — Работа 3"
                   data-modal-desc="Визуальная композиция и работа с цветом и формой."
                   aria-label="Открыть работу 3"
                 >
-                  <img src="work3.webp" alt="Дизайн-проект — Работа 3" class="work-img">
+                  <img src="images/content/work3.webp" alt="Дизайн-проект — Работа 3" class="work-img">
                 </button>
               </figure>
               <div class="film-holes film-holes--bottom" aria-hidden="true"></div>
@@ -260,6 +259,6 @@
 
   <!-- GSAP (CDN) и основной скрипт -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-  <script src="script.js" defer></script>
+  <script src="js/app.js" defer></script>
 </body>
 </html>
