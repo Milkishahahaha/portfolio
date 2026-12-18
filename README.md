@@ -4,8 +4,6 @@
 
 **Сайт:** [milkishahahaha.github.io/portfolio](https://milkishahahaha.github.io/portfolio/)
 
-![Скриншот сайта](images/screenshot.png)
-
 ## Возможности
 
 - Светлая и тёмная темы, выбор сохраняется в `localStorage`.
