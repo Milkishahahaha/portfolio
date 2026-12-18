@@ -125,6 +125,14 @@ textarea {
 }
 
 /* Фоновый горошек и звезда */
+.bg-decor {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
 .bg-dots {
   position: absolute;
   top: 0;
@@ -141,7 +149,7 @@ textarea {
 .bg-star {
   position: absolute;
   bottom: 140px;
-  right: -30px;
+  right: 0;
   font-size: clamp(220px, 32vw, 380px);
   color: var(--star-color);
   transform: rotate(-15deg);
