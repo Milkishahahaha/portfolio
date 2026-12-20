@@ -1,0 +1,6 @@
+{
+  "name": "portfolio-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CLI-аудитор портфолио (SEO, доступность, производительность, безопасность)"
+}
