@@ -21,7 +21,8 @@
 - HTML5 (семантическая разметка)
 - CSS3: Flexbox, Grid, CSS-переменные, `clamp()`, media queries, именование по БЭМ
 - JavaScript (ES6+, строгий режим, без фреймворков)
-- [GSAP](https://gsap.com/) 3.12.5 (подключается через CDN)
+- [GSAP](https://gsap.com/) 3.12.5 (локальная копия `js/gsap.min.js`)
+- [normalize.css](https://github.com/necolas/normalize.css) 8.0.1 (сброс и нормализация стилей, `css/normalize.css`)
 
 ## Как запустить
 
@@ -36,19 +37,21 @@ git clone https://github.com/Milkishahahaha/portfolio.git
 cd portfolio
 ```
 
-Для работы анимаций и карусели нужен интернет: библиотека GSAP загружается с CDN.
+Интернет не нужен: GSAP и normalize.css лежат в репозитории.
 
 ## Структура проекта
 
 ```text
 portfolio/
 ├── css/
+│   ├── normalize.css     # нормализация стилей
 │   └── styles.css        # все стили
 ├── fonts/                # Montserrat и Inter (woff2)
 ├── images/
 │   ├── content/          # фото и работы, обложка для соцсетей
 │   └── favicons/         # иконки сайта
 ├── js/
+│   ├── gsap.min.js       # библиотека анимаций GSAP
 │   └── app.js            # темы, карусель, модальное окно, форма
 ├── .editorconfig         # единые настройки редактора
 ├── index.html
