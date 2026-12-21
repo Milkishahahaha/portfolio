@@ -1,6 +1,13 @@
 {
   "name": "portfolio-audit",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "CLI-аудитор портфолио (SEO, доступность, производительность, безопасность)"
+  "description": "Модульный CLI-аудитор портфолио с проверкой контраста по WCAG 2 и APCA",
+  "scripts": {
+    "audit": "node audit.js"
+  },
+  "dependencies": {
+    "apca-w3": "^0.1.9-4",
+    "wcag-contrast": "^3.0.0"
+  }
 }
