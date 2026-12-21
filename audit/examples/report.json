@@ -1,0 +1,121 @@
+﻿{
+  "target": "A:\\╤Б╨░╨╣╤В ╨╝╨╛╨╣\\portfolio",
+  "mode": "local",
+  "checkedAt": "2026-12-21T10:13:09.743Z",
+  "seo": {
+    "checks": [
+      {
+        "name": "title",
+        "value": "╨Ь╨╕╨╗╤П╤Г╤И╨░ тАФ ╨Ф╨╕╨╖╨░╨╣╨╜╨╡╤А"
+      },
+      {
+        "name": "meta_description",
+        "value": "╨Я╨╛╤А╤В╤Д╨╛╨╗╨╕╨╛ ╨┤╨╕╨╖╨░╨╣╨╜╨╡╤А╨░ ╨Ь╨╕╨╗╤П╤Г╤И╨╕: ╨│╤А╨░╤Д╨╕╤З╨╡╤Б╨║╨╕╨╣ ╨╕ UX-╨┤╨╕╨╖╨░╨╣╨╜, ╨▓╨╕╨╖╤Г╨░╨╗╤М╨╜╤Л╨╡ ╨║╨╛╨╝╨┐╨╛╨╖╨╕╤Ж╨╕╨╕, ╨║╨╛╨╜╤В╨░╨║╤В╤Л ╨╕ ╤Д╨╛╤А╨╝╨░ ╨╛╨▒╤А╨░╤В╨╜╨╛╨╣ ╤Б╨▓╤П╨╖╨╕."
+      },
+      {
+        "name": "open_graph",
+        "value": [
+          "og:type",
+          "og:locale",
+          "og:site_name",
+          "og:title",
+          "og:description",
+          "og:image",
+          "og:image:alt"
+        ]
+      },
+      {
+        "name": "h1_count",
+        "value": 1
+      },
+      {
+        "name": "imgs_total",
+        "value": 5
+      },
+      {
+        "name": "imgs_missing_alt",
+        "value": 0
+      }
+    ],
+    "issues": []
+  },
+  "a11y": {
+    "checks": [
+      {
+        "name": "html_lang",
+        "value": "ru"
+      },
+      {
+        "name": "headings_order",
+        "value": [
+          1,
+          2,
+          2,
+          3,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "aria_attributes_count",
+        "value": 39
+      },
+      {
+        "name": "css_color_pairs_checked",
+        "value": 0
+      }
+    ],
+    "issues": []
+  },
+  "performance": {
+    "requestsCount": 12,
+    "totalBytes": 826425,
+    "largestFiles": [
+      {
+        "name": "fonts\\Inter-VariableFont_opsz,wght.woff2",
+        "bytes": 349484
+      },
+      {
+        "name": "fonts\\Montserrat-VariableFont_wght.woff2",
+        "bytes": 206048
+      },
+      {
+        "name": "images\\content\\work3.webp",
+        "bytes": 50228
+      },
+      {
+        "name": "images\\favicons\\apple-icon.png",
+        "bytes": 45122
+      },
+      {
+        "name": "images\\content\\photo.webp",
+        "bytes": 44510
+      }
+    ],
+    "missingAssets": [
+      "photo.webp",
+      "work1.webp",
+      "work2.webp",
+      "work3.webp",
+      "favicon.ico",
+      "favicon-32x32.png",
+      "favicon-16x16.png",
+      "apple-touch-icon.png",
+      "style.css",
+      "script.js"
+    ]
+  },
+  "security": {
+    "checks": [
+      {
+        "name": "target_blank_without_noopener",
+        "value": 0
+      },
+      {
+        "name": "http_links",
+        "value": []
+      }
+    ],
+    "issues": []
+  }
+}
